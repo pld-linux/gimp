@@ -21,13 +21,13 @@ Summary(uk.UTF-8):	The GNU Image Manipulation Program
 Summary(zh_CN.UTF-8):	[图像]GNU图象处理工具
 Summary(zh_TW.UTF-8):	[圖像]GNU圖象處理工具
 Name:		gimp
-Version:	3.2.6
+Version:	3.2.8
 Release:	1
 Epoch:		1
 License:	GPL v3+
 Group:		X11/Applications/Graphics
 Source0:	https://download.gimp.org/pub/gimp/v3.2/%{name}-%{version}.tar.xz
-# Source0-md5:	d4dbb4681eb28e4e6455666c880e5f1b
+# Source0-md5:	04f314be47de07c48d294fa52cdf60a4
 Patch0:		%{name}-home_etc.patch
 URL:		https://www.gimp.org/
 BuildRequires:	AppStream-devel >= 0.16.1
